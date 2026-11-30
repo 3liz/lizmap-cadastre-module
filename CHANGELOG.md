@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.3.3 - 2026-11-30
+
 ### Fixed
 
 * **Journal de Lizmap** : plus d'erreurs `Undefined property: stdClass::$commune` ou `$section`
